@@ -1,0 +1,32 @@
+.bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #35404a;
+  color: #c9fa76;
+}
+.bar strong {
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+.bar form {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+}
+.bar input,
+.bar button {
+  padding: 12px;
+  border: 0;
+  font: inherit;
+}
+.bar input {
+  flex: 1;
+  min-width: 0;
+}
+.bar button {
+  cursor: pointer;
+  background: #c9fa76;
+}

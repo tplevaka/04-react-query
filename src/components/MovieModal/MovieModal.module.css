@@ -1,0 +1,25 @@
+.modal {
+  background: #19232d;
+  color: white;
+  width: min(90vw, 580px);
+  border: 0;
+  padding: 0;
+  border-radius: 16px;
+  font: 16px/1.6 system-ui;
+}
+.modal::backdrop {
+  background: #000b;
+}
+.modal article {
+  padding: 24px;
+}
+.modal img {
+  width: 100%;
+}
+.modal button {
+  float: right;
+  cursor: pointer;
+  padding: 8px;
+  background: #c9fa76;
+  border: none;
+}

@@ -1,0 +1,31 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(180px, 100%), 1fr));
+  gap: 26px 18px;
+  list-style: none;
+  padding: 0;
+}
+.grid button {
+  width: 100%;
+  background: none;
+  color: inherit;
+  border: 0;
+  font: 600 16px system-ui;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+}
+.grid button:hover {
+  color: #c9fa76;
+}
+.grid img,
+.grid span {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  background: #23303e;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}

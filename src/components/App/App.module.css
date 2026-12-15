@@ -1,0 +1,36 @@
+.shell {
+  background: #10151b;
+  color: #f4f3ec;
+  min-height: 100vh;
+  padding: 3vw 6vw;
+  box-sizing: border-box;
+  font: 16px system-ui;
+}
+.shell h1 {
+  max-width: 14ch;
+  font-size: clamp(40px, 8vw, 110px);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+  margin: 12vh 0;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0;
+}
+.pagination li {
+  list-style: none;
+}
+.pagination a {
+  display: block;
+  padding: 9px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.active a,
+.pagination a:hover {
+  color: #12181e;
+  background: #c9fa76;
+}

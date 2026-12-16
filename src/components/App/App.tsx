@@ -1,3 +1,5 @@
+import Loader from "../Loader/Loader";
+import ErrorMessage from "../ErrorMessage/ErrorMessage";
 import s from "./App.module.css";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -28,13 +30,8 @@ export default function App() {
         }}
       />
       {!query && <h1>What are you watching tonight?</h1>}
-      {isLoading && <p role="status">Loading movies…</p>}
-      {isError && (
-        <p role="alert">
-          Unable to load movies.{" "}
-          <button onClick={() => void refetch()}>Try again</button>
-        </p>
-      )}
+      {isLoading && <Loader />}
+      {isError && <ErrorMessage onRetry={() => void refetch()} />}
       {data &&
         (data.results.length ? (
           <MovieGrid movies={data.results} onSelect={setMovie} />

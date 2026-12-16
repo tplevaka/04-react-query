@@ -18,6 +18,13 @@ export default function MovieModal({ movie, onClose }: MovieModalProps) {
       document.body.style.overflow = previous;
     };
   }, []);
+  useEffect(() => {
+    function handleEscape(event: KeyboardEvent) {
+      if (event.key === 'Escape') { event.preventDefault(); onClose(); }
+    }
+    window.addEventListener('keydown', handleEscape);
+    return () => window.removeEventListener('keydown', handleEscape);
+  }, [onClose]);
   return createPortal(
     <dialog
       className={s.modal}
